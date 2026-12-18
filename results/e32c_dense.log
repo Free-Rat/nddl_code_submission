@@ -1,0 +1,26 @@
+=== 16:02 START final_e32c_dense (r_bg_s 4.923583984374999)
+using: python
+SST background: r_bg_s=4.924 Hz/source (VIP r_bg_v=0.75 Hz/source)
+Tonic baseline currents: VIP=0.00 pA, SST=0.00 pA (zero = main model; nonzero = labelled E19 paper-baseline control)
+running 640 trials on 8 processes | 1 configs | 8 arousal levels | arms=['AB'] | mu=[130.7] | kappa_V=[0.6] | g_se=[0.3] | tau_rec=[90.0] | tau_AHP_VIP=[63.0] ms | readout=[50.0] ms
+ran 640 trials in 46.5 min (34.9 s/trial serial-equivalent)
+saved results/exp4_final_e32c_dense_results.json
+saved results/exp4_final_e32c_dense_trials.csv
+saved results/exp4_final_e32c_dense_summary.md
+
+   kS  g_vs    a   n   hit  noch  dprime  RTpaper  RT hit    VIP    SST
+ 0.23  0.21  1.0  80  0.54  0.46    0.19     1060    1166   4.16   6.99
+ 0.23  0.21  1.2  80  0.49  0.51   -0.06     1061    1134   4.63   6.97
+ 0.23  0.21  1.4  80  0.54  0.46    0.19     1055    1147   5.15   6.94
+ 0.23  0.21  2.0  80  0.62  0.38    0.64     1028    1109   7.13   6.86
+ 0.23  0.21  3.8  80  0.65  0.35    0.77     1033    1140  12.95   6.85
+ 0.23  0.21  4.0  80  0.60  0.40    0.51     1033    1110  13.69   6.87
+ 0.23  0.21  4.2  80  0.59  0.41    0.44     1039    1123  14.32   6.89
+ 0.23  0.21  4.3  80  0.57  0.42    0.38     1042    1123  14.90   6.91
+saved results/exp4_final_e32c_dense_u_metrics.json
+saved results/exp4_final_e32c_dense_u_screen.png
+saved results/exp4_final_e32c_dense_u_screen.pdf
+
+rank by U_d (interior d' peak):
+  [AB] mu=131 gse=0.30 kS=0.23 gv=0.2 tau=90 tauAHP=63 dgAHP=1.3 rbgS=4.92 tonicV=0.0pA tonicS=0.0pA sig=0.0 ro=50 U_d=+0.49 [+0.23,+1.16]  peak_a=3.8  U_RT=+23  trough_a=2.0  SST_min_a=3.8  sst_int=True  p_fall=0.0703125  p_rise=0.01171875  sst_min_resolved=False  rt_hit_trough_a=1.99  n_sst_violations=0  aligned=True  genuine=True  peak_sat=False  fall_non_sat=True
+=== 16:48 END final_e32c_dense

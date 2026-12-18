@@ -1,0 +1,22 @@
+using: python
+SST background: r_bg_s=5.142 Hz/source (VIP r_bg_v=0.75 Hz/source)
+Tonic baseline currents: VIP=0.00 pA, SST=0.00 pA (zero = main model; nonzero = labelled E19 paper-baseline control)
+running 72 trials on 8 processes | 2 configs | 3 arousal levels | arms=['none', 'B'] | mu=[130.7] | kappa_V=[0.6] | g_se=[0.3] | tau_rec=[100.0] | tau_AHP_VIP=[63.0] ms | readout=[50.0] ms
+ran 72 trials in 4.4 min (29.5 s/trial serial-equivalent)
+saved results/exp4_rep_mech_results.json
+saved results/exp4_rep_mech_trials.csv
+saved results/exp4_rep_mech_summary.md
+
+per-config summary (low / peak / high arousal):
+config                                      hit lo  hit pk  hit hi   dplo   dppk   dphi
+[none] mu=131 gse=0.30 kS=0.50 gv=0.5 tau=100 tauAHP=63 dgAHP=1.3 rbgS=5.14 tonicV=0.0pA tonicS=0.0pA sig=0.0 ro=50    0.75    1.00    1.00   1.35   3.46   3.46
+[B] mu=131 gse=0.30 kS=0.50 gv=0.5 tau=100 tauAHP=63 dgAHP=1.3 rbgS=5.14 tonicV=0.0pA tonicS=0.0pA sig=0.0 ro=50    0.58    1.00    1.00   0.42   3.46   3.46
+saved results/exp4_rep_mech_u_metrics.json
+saved results/exp4_rep_mech_u_screen_calibration.png
+saved results/exp4_rep_mech_u_screen_calibration.pdf
+saved results/exp4_rep_mech_u_screen.png
+saved results/exp4_rep_mech_u_screen.pdf
+
+rank by U_d (interior d' peak):
+  [B] mu=131 gse=0.30 kS=0.50 gv=0.5 tau=100 tauAHP=63 dgAHP=1.3 rbgS=5.14 tonicV=0.0pA tonicS=0.0pA sig=0.0 ro=50 U_d=+1.52 [+0.76,+2.16]  peak_a=3.0  U_RT=+252  trough_a=3.0  SST_min_a=3.0  sst_int=True  p_fall=nan  p_rise=0.0625  sst_min_resolved=True  rt_hit_trough_a=3.0  n_sst_violations=0  aligned=True  genuine=False  peak_sat=True  fall_non_sat=False
+  [none] mu=131 gse=0.30 kS=0.50 gv=0.5 tau=100 tauAHP=63 dgAHP=1.3 rbgS=5.14 tonicV=0.0pA tonicS=0.0pA sig=0.0 ro=50 U_d=+1.06 [+0.35,+1.73]  peak_a=3.0  U_RT=+259  trough_a=5.0  SST_min_a=3.0  sst_int=True  p_fall=nan  p_rise=0.25  sst_min_resolved=False  rt_hit_trough_a=5.0  n_sst_violations=0  aligned=True  genuine=False  peak_sat=True  fall_non_sat=False

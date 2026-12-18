@@ -1,0 +1,121 @@
+{
+ "config": {
+  "tag": "smoke",
+  "mu": 65.0,
+  "ntrials": 1,
+  "arousals": [
+   0.0,
+   2.0,
+   5.0
+  ],
+  "kappa_v_scale": 0.28,
+  "kappa_s_values": [
+   0.75
+  ],
+  "g_vs_ns": [
+   1.533
+  ],
+  "g_vs_nominal_ns": 1.5,
+  "g_se_scale": 1.0,
+  "sfa_on": true,
+  "std_on": true,
+  "nproc": 3,
+  "n_configs": 1,
+  "n_trials": 3,
+  "wall_s": 12.770001649856567,
+  "configs": [
+   {
+    "kappa_s_scale": 0.75,
+    "g_vs_scale": 1.022,
+    "g_vs_ns": 1.533
+   }
+  ]
+ },
+ "metrics": [
+  {
+   "kappa_s_scale": 0.75,
+   "g_vs_scale": 1.022,
+   "g_vs_ns": 1.533,
+   "n": 3,
+   "arousals": [
+    0.0,
+    2.0,
+    5.0
+   ],
+   "dprime": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dprime_ci": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "rt_paper": [
+    1150.0,
+    1150.0,
+    1150.0
+   ],
+   "rt_paper_ci": [
+    [
+     1150.0,
+     1150.0
+    ],
+    [
+     1150.0,
+     1150.0
+    ],
+    [
+     1150.0,
+     1150.0
+    ]
+   ],
+   "vip": [
+    1.2763308030803016,
+    3.3288421754831683,
+    6.008359912971399
+   ],
+   "sst": [
+    1.4998737189187652,
+    1.721438537931474,
+    2.090588612890635
+   ],
+   "peak_a": 0.0,
+   "peak_dprime": 0.0,
+   "trough_a": 0.0,
+   "trough_rt": 1150.0,
+   "sst_min_a": 0.0,
+   "sst_min": 1.4998737189187652,
+   "u_d": 0.0,
+   "u_d_ci": [
+    0.0,
+    0.0
+   ],
+   "u_rt": 0.0,
+   "u_rt_ci": [
+    0.0,
+    0.0
+   ],
+   "u_d_quad": NaN,
+   "u_rt_quad": NaN,
+   "quad_vertex_d": NaN,
+   "quad_vertex_rt": NaN,
+   "quad_interior_d": false,
+   "quad_interior_rt": false,
+   "sst_depth": 0.2953574469859348,
+   "interior_peak": false,
+   "interior_trough": false,
+   "aligned": true
+  }
+ ]
+}

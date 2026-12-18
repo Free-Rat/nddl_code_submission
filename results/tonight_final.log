@@ -1,0 +1,43 @@
+=== 00:28 START R2
+using: python
+SST background: r_bg_s=5.142 Hz/source (VIP r_bg_v=0.75 Hz/source)
+Tonic baseline currents: VIP=0.00 pA, SST=0.00 pA (zero = main model; nonzero = labelled E19 paper-baseline control)
+running 400 trials on 8 processes | 1 configs | 8 arousal levels | arms=['AB'] | mu=[130.7] | kappa_V=[0.6] | g_se=[0.3] | tau_rec=[100.0] | tau_AHP_VIP=[63.0] ms | readout=[50.0] ms
+run_tonight_final.sh: line 14: 300519 Killed                     timeout --signal=INT $(left) bash run_u_screen.sh --tag rep_main $DATA --arms AB --ntrials 50 --arousals 0,1,2,3,3.5,4,4.5,5 --base-seed 90200
+Traceback (most recent call last):
+  File "experiments/paper_sst_map.py", line 132, in <module>
+    main()
+    ~~~~^^
+  File "experiments/paper_sst_map.py", line 106, in main
+    for key, (a, sst, hit, n) in load_model(tag, args.config).items():
+                                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "experiments/paper_sst_map.py", line 50, in load_model
+    rows = list(csv.DictReader(open(RES / f"exp4_{tag}_trials.csv")))
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/exp4_rep_main_trials.csv'
+=== 01:04 END R2
+=== 01:04 START R3
+using: python
+SST background: r_bg_s=5.142 Hz/source (VIP r_bg_v=0.75 Hz/source)
+Tonic baseline currents: VIP=0.00 pA, SST=0.00 pA (zero = main model; nonzero = labelled E19 paper-baseline control)
+running 180 trials on 8 processes | 3 configs | 3 arousal levels | arms=['none', 'A', 'B'] | mu=[130.7] | kappa_V=[0.6] | g_se=[0.3] | tau_rec=[100.0] | tau_AHP_VIP=[63.0] ms | readout=[50.0] ms
+ran 400 trials in 43.9 min (52.6 s/trial serial-equivalent)
+saved results/exp4_rep_main_results.json
+saved results/exp4_rep_main_trials.csv
+saved results/exp4_rep_main_summary.md
+
+   kS  g_vs    a   n   hit  noch  dprime  RTpaper  RT hit    VIP    SST
+ 0.50  0.50  0.0  50  0.32  0.68   -0.94     1095    1158   1.57   7.05
+ 0.50  0.50  1.0  50  0.66  0.34    0.82     1026    1125   4.06   6.79
+ 0.50  0.50  2.0  50  0.92  0.08    2.81      937    1038   7.18   6.48
+ 0.50  0.50  3.0  50  0.94  0.06    3.11      912     994  10.44   6.40
+ 0.50  0.50  3.5  50  0.90  0.10    2.56      920     989  12.11   6.43
+ 0.50  0.50  4.0  50  0.90  0.10    2.56      955    1066  13.80   6.48
+ 0.50  0.50  4.5  50  0.86  0.14    2.16      980    1104  15.49   6.60
+ 0.50  0.50  5.0  50  0.76  0.24    1.41     1021    1160  17.19   6.73
+saved results/exp4_rep_main_u_metrics.json
+saved results/exp4_rep_main_u_screen.png
+saved results/exp4_rep_main_u_screen.pdf
+
+rank by U_d (interior d' peak):
+  [AB] mu=131 gse=0.30 kS=0.50 gv=0.5 tau=100 tauAHP=63 dgAHP=1.3 rbgS=5.14 tonicV=0.0pA tonicS=0.0pA sig=0.0 ro=50 U_d=+2.87 [+2.41,+4.39]  peak_a=3.0  U_RT=+146  trough_a=3.0  SST_min_a=3.0  sst_int=True  p_fall=0.00390625  p_rise=9.313225746154785e-10  sst_min_resolved=True  rt_hit_trough_a=3.5  n_sst_violations=0  aligned=True  genuine=True  peak_sat=False  fall_non_sat=True

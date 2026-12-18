@@ -1,0 +1,41 @@
+# Conda environment for the NDDL spiking-model code.
+#
+#   conda env create -f environment.yml
+#   conda activate nddl
+#   (then, from this folder:)
+#   python experiments/exp3c_arousal_probe.py --ntrials 8 --arousals 0,1,2,3,4,5 --mu 85 --tag smoke
+#
+# Versions are pinned to what the code was verified against
+# (brian2 2.11.0 on Python 3.14). brian2 2.11.0 is available from
+# conda-forge as prebuilt linux-64 / osx-64 / osx-arm64 / win-64 packages
+# for Python 3.13-3.15; if your platform lacks a build, use the pip
+# fallback at the bottom.
+#
+# A conda Python ships Python.h, so Brian2's Cython code generation
+# usually works here (unlike the bare system Python used during
+# development, which fell back to the slower numpy target). To use it:
+#   export NDDL_CODEGEN=cython    # before running; falls back to numpy if
+#                                 # compilation fails
+# params.runtime_config() reads that variable; the default stays numpy.
+
+name: nddl
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.14
+  - numpy
+  - scipy
+  - matplotlib
+  - brian2=2.11.0
+
+# --- pip fallback (only if the conda solve fails on your platform) ---
+# dependencies:
+#   - python=3.14
+#   - numpy
+#   - scipy
+#   - matplotlib
+#   - pip
+#   - pip:
+#       - brian2==2.11.0

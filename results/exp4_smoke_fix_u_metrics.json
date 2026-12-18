@@ -1,0 +1,205 @@
+{
+ "config": {
+  "tag": "smoke_fix",
+  "ntrials": 2,
+  "arousals": [
+   0.0,
+   2.0,
+   5.0
+  ],
+  "mu_values": [
+   70.0
+  ],
+  "kappa_v_values": [
+   0.6
+  ],
+  "g_se_values": [
+   1.0
+  ],
+  "u_values": [
+   null
+  ],
+  "tau_rec_values": [
+   100.0
+  ],
+  "tau_ahp_vip_values": [
+   63.0
+  ],
+  "dg_ahp_vip_values": [
+   1.3
+  ],
+  "r_bg_s_hz": 4.3197265625,
+  "r_bg_v_hz": 0.75,
+  "sst_target_hz": 6.3,
+  "readout_window_values": [
+   50.0
+  ],
+  "mu": 70.0,
+  "kappa_v_scale": 0.6,
+  "g_se_scale": 1.0,
+  "u_std": null,
+  "tau_rec_ms": 100.0,
+  "tau_ahp_vip_ms": 63.0,
+  "readout_window_ms": 50.0,
+  "kappa_s_values": [
+   1.25
+  ],
+  "g_vs_ns": [
+   2.3
+  ],
+  "g_vs_nominal_ns": 1.5,
+  "arms": [
+   [
+    "AB",
+    true,
+    true
+   ]
+  ],
+  "sfa_on": true,
+  "std_on": true,
+  "nproc": 8,
+  "n_configs": 1,
+  "n_trials": 6,
+  "wall_s": 25.506894826889038,
+  "configs": [
+   {
+    "arm": "AB",
+    "sfa_on": true,
+    "std_on": true,
+    "kappa_v_scale": 0.6,
+    "mu_hz": 70.0,
+    "g_se_scale": 1.0,
+    "u_std": null,
+    "tau_rec_ms": 100.0,
+    "tau_ahp_vip_ms": 63.0,
+    "dg_ahp_vip": 1.3,
+    "r_bg_s_hz": 4.3197265625,
+    "r_bg_v_hz": 0.75,
+    "readout_window_ms": 50.0,
+    "kappa_s_scale": 1.25,
+    "g_vs_scale": 1.533333,
+    "g_vs_ns": 2.3
+   }
+  ]
+ },
+ "metrics": [
+  {
+   "arm": "AB",
+   "kappa_s_scale": 1.25,
+   "g_vs_scale": 1.533333,
+   "g_vs_ns": 2.2999995,
+   "kappa_v_pA": 12.0,
+   "mu_hz": 70.0,
+   "g_se_scale": 1.0,
+   "tau_rec_ms": 100.0,
+   "tau_ahp_vip_ms": 63.0,
+   "readout_window_ms": 50.0,
+   "config_label": "[AB] mu=70 gse=1.00 kS=1.25 gv=2.3 tau=100 tauAHP=63 dgAHP=1.3 rbgS=4.32 ro=50",
+   "n": 3,
+   "arousals": [
+    0.0,
+    2.0,
+    5.0
+   ],
+   "dprime": [
+    -1.3489795003921634,
+    0.0,
+    1.3489795003921634
+   ],
+   "dprime_ci": [
+    [
+     -1.3489795003921634,
+     -1.3489795003921634
+    ],
+    [
+     -1.3489795003921634,
+     1.3489795003921634
+    ],
+    [
+     1.3489795003921634,
+     1.3489795003921634
+    ]
+   ],
+   "rt_paper": [
+    1150.0,
+    1116.15,
+    604.4000000000001
+   ],
+   "rt_paper_ci": [
+    [
+     1150.0,
+     1150.0
+    ],
+    [
+     1082.3000000000002,
+     1150.0
+    ],
+    [
+     588.8499999999999,
+     619.95
+    ]
+   ],
+   "vip": [
+    1.5715287261286757,
+    7.269442025073701,
+    17.30479680667617
+   ],
+   "sst": [
+    3.813084502442054,
+    1.0525438830218512,
+    0.2565976237906882
+   ],
+   "e1": [
+    0.9902533859270075,
+    5.48845361691172,
+    24.184247690180634
+   ],
+   "hit": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "no_choice": [
+    1.0,
+    0.5,
+    0.0
+   ],
+   "peak_a": 5.0,
+   "peak_dprime": 1.3489795003921634,
+   "trough_a": 5.0,
+   "trough_rt": 604.4000000000001,
+   "sst_min_a": 5.0,
+   "sst_min": 0.2565976237906882,
+   "u_d": 1.3489795003921634,
+   "u_d_ci": [
+    1.3489795003921634,
+    1.3489795003921634
+   ],
+   "u_rt": 272.79999999999995,
+   "u_rt_ci": [
+    265.025,
+    280.57500000000005
+   ],
+   "u_d_quad": 1.89981279638563,
+   "u_rt_quad": -288.93696352387246,
+   "quad_vertex_d": 8.499999999999998,
+   "quad_vertex_rt": 0.7246325722653094,
+   "quad_interior_d": false,
+   "quad_interior_rt": true,
+   "sst_depth": 1.7782434393256827,
+   "saturated": [
+    false,
+    false,
+    true
+   ],
+   "interior_peak": false,
+   "interior_trough": false,
+   "interior_sst_min": false,
+   "p_fall_paired": NaN,
+   "aligned": false,
+   "peak_saturated": true,
+   "fall_non_saturated": false,
+   "genuine_u": false
+  }
+ ]
+}

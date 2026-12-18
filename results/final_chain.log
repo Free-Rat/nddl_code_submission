@@ -1,0 +1,32 @@
+=== 13:43 START final_e31
+using: python
+SST background: r_bg_s=5.142 Hz/source (VIP r_bg_v=0.75 Hz/source)
+Tonic baseline currents: VIP=0.00 pA, SST=0.00 pA (zero = main model; nonzero = labelled E19 paper-baseline control)
+running 900 trials on 8 processes | 1 configs | 15 arousal levels | arms=['AB'] | mu=[130.7] | kappa_V=[0.28] | g_se=[0.3] | tau_rec=[120.0] | tau_AHP_VIP=[63.0] ms | readout=[50.0] ms
+ran 900 trials in 63.7 min (34.0 s/trial serial-equivalent)
+saved results/exp4_final_e31_results.json
+saved results/exp4_final_e31_trials.csv
+saved results/exp4_final_e31_summary.md
+
+   kS  g_vs    a   n   hit  noch  dprime  RTpaper  RT hit    VIP    SST
+ 0.27  0.50  1.2  60  0.47  0.53   -0.17     1083    1214   2.85   7.09
+ 0.27  0.50  1.5  60  0.45  0.55   -0.25     1071    1151   3.17   7.08
+ 0.27  0.50  1.8  60  0.42  0.58   -0.42     1080    1163   3.49   7.07
+ 0.27  0.50  2.0  60  0.48  0.52   -0.08     1061    1134   3.82   7.05
+ 0.27  0.50  2.2  60  0.50  0.50    0.00     1065    1161   4.16   7.04
+ 0.27  0.50  2.5  60  0.60  0.40    0.51     1056    1188   4.50   7.02
+ 0.27  0.50  2.8  60  0.53  0.47    0.17     1061    1166   4.87   7.01
+ 0.27  0.50  3.0  60  0.58  0.42    0.42     1048    1151   5.23   7.00
+ 0.27  0.50  3.2  60  0.62  0.38    0.59     1052    1181   5.59   6.99
+ 0.27  0.50  3.5  60  0.57  0.43    0.34     1052    1154   5.96   6.99
+ 0.27  0.50  3.8  60  0.60  0.40    0.51     1059    1197   6.34   6.99
+ 0.27  0.50  4.0  60  0.62  0.38    0.59     1050    1175   6.72   6.99
+ 0.27  0.50  4.2  60  0.53  0.47    0.17     1061    1165   7.10   7.00
+ 0.27  0.50  4.5  60  0.62  0.38    0.59     1070    1241   7.48   7.01
+ 0.27  0.50  4.8  60  0.47  0.53   -0.17     1067    1144   7.85   7.02
+saved results/exp4_final_e31_u_metrics.json
+saved results/exp4_final_e31_u_screen.png
+saved results/exp4_final_e31_u_screen.pdf
+
+rank by U_d (interior d' peak):
+  [AB] mu=131 gse=0.30 kS=0.27 gv=0.5 tau=120 tauAHP=63 dgAHP=1.3 rbgS=5.14 tonicV=0.0pA tonicS=0.0pA sig=0.0 ro=50 U_d=+0.76 [+0.64,+1.69]  peak_a=3.2  U_RT=+27  trough_a=3.0  SST_min_a=3.5  sst_int=True  p_fall=0.03515625  p_rise=0.01171875  sst_min_resolved=False  rt_hit_trough_a=2.0  n_sst_violations=2  aligned=True  genuine=True  peak_sat=False  fall_non_sat=True

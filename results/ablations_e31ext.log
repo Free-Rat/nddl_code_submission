@@ -1,0 +1,24 @@
+=== 15:03 START e31_ablate
+using: python
+SST background: r_bg_s=5.142 Hz/source (VIP r_bg_v=0.75 Hz/source)
+Tonic baseline currents: VIP=0.00 pA, SST=0.00 pA (zero = main model; nonzero = labelled E19 paper-baseline control)
+running 120 trials on 8 processes | 2 configs | 3 arousal levels | arms=['A', 'B'] | mu=[130.7] | kappa_V=[0.28] | g_se=[0.3] | tau_rec=[120.0] | tau_AHP_VIP=[63.0] ms | readout=[50.0] ms
+ran 120 trials in 17.2 min (68.7 s/trial serial-equivalent)
+saved results/exp4_e31_ablate_results.json
+saved results/exp4_e31_ablate_trials.csv
+saved results/exp4_e31_ablate_summary.md
+
+per-config summary (low / peak / high arousal):
+config                                      hit lo  hit pk  hit hi   dplo   dppk   dphi
+[A] mu=131 gse=0.30 kS=0.27 gv=0.5 tau=120 tauAHP=63 dgAHP=1.3 rbgS=5.14 tonicV=0.0pA tonicS=0.0pA sig=0.0 ro=50    0.75    1.00    1.00   1.35   3.92   3.92
+[B] mu=131 gse=0.30 kS=0.27 gv=0.5 tau=120 tauAHP=63 dgAHP=1.3 rbgS=5.14 tonicV=0.0pA tonicS=0.0pA sig=0.0 ro=50    1.00    1.00    1.00   3.92   3.92   3.92
+saved results/exp4_e31_ablate_u_metrics.json
+saved results/exp4_e31_ablate_u_screen_calibration.png
+saved results/exp4_e31_ablate_u_screen_calibration.pdf
+saved results/exp4_e31_ablate_u_screen.png
+saved results/exp4_e31_ablate_u_screen.pdf
+
+rank by U_d (interior d' peak):
+  [A] mu=131 gse=0.30 kS=0.27 gv=0.5 tau=120 tauAHP=63 dgAHP=1.3 rbgS=5.14 tonicV=0.0pA tonicS=0.0pA sig=0.0 ro=50 U_d=+1.29 [+0.68,+1.71]  peak_a=3.0  U_RT=+113  trough_a=4.8  SST_min_a=4.8  sst_int=False  p_fall=nan  p_rise=0.0625  sst_min_resolved=False  rt_hit_trough_a=4.75  n_sst_violations=0  aligned=False  genuine=False  peak_sat=True  fall_non_sat=False
+  [B] mu=131 gse=0.30 kS=0.27 gv=0.5 tau=120 tauAHP=63 dgAHP=1.3 rbgS=5.14 tonicV=0.0pA tonicS=0.0pA sig=0.0 ro=50 U_d=+0.00 [+0.00,+0.00]  peak_a=1.2  U_RT=+116  trough_a=4.8  SST_min_a=4.8  sst_int=False  p_fall=nan  p_rise=nan  sst_min_resolved=False  rt_hit_trough_a=4.75  n_sst_violations=0  aligned=False  genuine=False  peak_sat=True  fall_non_sat=False
+=== 15:21 END e31_ablate
